@@ -1,0 +1,151 @@
+id,split,scenario,topic,text
+R001,development,solar panel,Technology readiness,What is the difference between a bench test and a rooftop trial in the solar panel discussion?
+R002,development,solar panel,Technology readiness,I can’t tell whether a bench test means the same thing as a rooftop trial.
+R003,development,solar panel,Technology readiness,"I get the definition, but I cannot decide which evidence to use for the solar panel."
+R004,development,solar panel,Technology readiness,"When I tried the solar panel exercise, I got stuck choosing between a bench test and a rooftop trial."
+R005,development,solar panel,Technology readiness,The diagram for the solar panel went too fast for me to copy the last step.
+R006,development,solar panel,Technology readiness,Could we have another example of a rooftop trial before we move on?
+R007,development,solar panel,Technology readiness,Please show how sunlight changes outdoors changes the decision. I could not apply the rule on my own.
+R008,development,solar panel,Technology readiness,"In the solar panel case, a bench test leaves something out because sunlight changes outdoors."
+R009,development,solar panel,Technology readiness,The solar panel came up in another class too.
+R010,development,solar panel,Technology readiness,I liked the discussion of a bench test.
+R011,development,warehouse sensor,Technology readiness,What is the difference between a simulation and a warehouse pilot in the warehouse sensor discussion?
+R012,development,warehouse sensor,Technology readiness,I can’t tell whether a simulation means the same thing as a warehouse pilot.
+R013,development,warehouse sensor,Technology readiness,"I get the definition, but I cannot decide which evidence to use for the warehouse sensor."
+R014,development,warehouse sensor,Technology readiness,"When I tried the warehouse sensor exercise, I got stuck choosing between a simulation and a warehouse pilot."
+R015,development,warehouse sensor,Technology readiness,The diagram for the warehouse sensor went too fast for me to copy the last step.
+R016,development,warehouse sensor,Technology readiness,Could we have another example of a warehouse pilot before we move on?
+R017,development,warehouse sensor,Technology readiness,Please show how metal shelves block the signal changes the decision. I could not apply the rule on my own.
+R018,development,warehouse sensor,Technology readiness,"In the warehouse sensor case, a simulation leaves something out because metal shelves block the signal."
+R019,development,warehouse sensor,Technology readiness,The warehouse sensor came up in another class too.
+R020,development,warehouse sensor,Technology readiness,I liked the discussion of a simulation.
+R021,development,sorting robot,Technology readiness,What is the difference between a staged demo and a factory pilot in the sorting robot discussion?
+R022,development,sorting robot,Technology readiness,I can’t tell whether a staged demo means the same thing as a factory pilot.
+R023,development,sorting robot,Technology readiness,"I get the definition, but I cannot decide which evidence to use for the sorting robot."
+R024,development,sorting robot,Technology readiness,"When I tried the sorting robot exercise, I got stuck choosing between a staged demo and a factory pilot."
+R025,development,sorting robot,Technology readiness,The diagram for the sorting robot went too fast for me to copy the last step.
+R026,development,sorting robot,Technology readiness,Could we have another example of a factory pilot before we move on?
+R027,development,sorting robot,Technology readiness,Please show how packages arrive in uneven batches changes the decision. I could not apply the rule on my own.
+R028,development,sorting robot,Technology readiness,"In the sorting robot case, a staged demo leaves something out because packages arrive in uneven batches."
+R029,development,sorting robot,Technology readiness,The sorting robot came up in another class too.
+R030,development,sorting robot,Technology readiness,I liked the discussion of a staged demo.
+R031,validation,inspection camera,Technology readiness,What is the difference between a lab result and a bridge trial in the inspection camera discussion?
+R032,validation,inspection camera,Technology readiness,I can’t tell whether a lab result means the same thing as a bridge trial.
+R033,validation,inspection camera,Technology readiness,"I get the definition, but I cannot decide which evidence to use for the inspection camera."
+R034,validation,inspection camera,Technology readiness,"When I tried the inspection camera exercise, I got stuck choosing between a lab result and a bridge trial."
+R035,validation,inspection camera,Technology readiness,The diagram for the inspection camera went too fast for me to copy the last step.
+R036,validation,inspection camera,Technology readiness,Could we have another example of a bridge trial before we move on?
+R037,validation,inspection camera,Technology readiness,Please show how glare varies across the deck changes the decision. I could not apply the rule on my own.
+R038,validation,inspection camera,Technology readiness,"In the inspection camera case, a lab result leaves something out because glare varies across the deck."
+R039,validation,inspection camera,Technology readiness,The inspection camera came up in another class too.
+R040,validation,inspection camera,Technology readiness,I liked the discussion of a lab result.
+R041,development,bus app,Technology adoption,What is the difference between an install and weekly use in the bus app discussion?
+R042,development,bus app,Technology adoption,I can’t tell whether an install means the same thing as weekly use.
+R043,development,bus app,Technology adoption,"I get the definition, but I cannot decide which evidence to use for the bus app."
+R044,development,bus app,Technology adoption,"When I tried the bus app exercise, I got stuck choosing between an install and weekly use."
+R045,development,bus app,Technology adoption,The diagram for the bus app went too fast for me to copy the last step.
+R046,development,bus app,Technology adoption,Could we have another example of weekly use before we move on?
+R047,development,bus app,Technology adoption,Please show how commuters already have a route planner changes the decision. I could not apply the rule on my own.
+R048,development,bus app,Technology adoption,"In the bus app case, an install leaves something out because commuters already have a route planner."
+R049,development,bus app,Technology adoption,The bus app came up in another class too.
+R050,development,bus app,Technology adoption,I liked the discussion of an install.
+R051,development,inventory tablet,Technology adoption,What is the difference between a sign-up and repeat use in the inventory tablet discussion?
+R052,development,inventory tablet,Technology adoption,I can’t tell whether a sign-up means the same thing as repeat use.
+R053,development,inventory tablet,Technology adoption,"I get the definition, but I cannot decide which evidence to use for the inventory tablet."
+R054,development,inventory tablet,Technology adoption,"When I tried the inventory tablet exercise, I got stuck choosing between a sign-up and repeat use."
+R055,development,inventory tablet,Technology adoption,The diagram for the inventory tablet went too fast for me to copy the last step.
+R056,development,inventory tablet,Technology adoption,Could we have another example of repeat use before we move on?
+R057,development,inventory tablet,Technology adoption,Please show how staff need to change their shift routine changes the decision. I could not apply the rule on my own.
+R058,development,inventory tablet,Technology adoption,"In the inventory tablet case, a sign-up leaves something out because staff need to change their shift routine."
+R059,development,inventory tablet,Technology adoption,The inventory tablet came up in another class too.
+R060,development,inventory tablet,Technology adoption,I liked the discussion of a sign-up.
+R061,development,booking system,Technology adoption,What is the difference between a free trial and a renewal in the booking system discussion?
+R062,development,booking system,Technology adoption,I can’t tell whether a free trial means the same thing as a renewal.
+R063,development,booking system,Technology adoption,"I get the definition, but I cannot decide which evidence to use for the booking system."
+R064,development,booking system,Technology adoption,"When I tried the booking system exercise, I got stuck choosing between a free trial and a renewal."
+R065,development,booking system,Technology adoption,The diagram for the booking system went too fast for me to copy the last step.
+R066,development,booking system,Technology adoption,Could we have another example of a renewal before we move on?
+R067,development,booking system,Technology adoption,Please show how booking by phone still works changes the decision. I could not apply the rule on my own.
+R068,development,booking system,Technology adoption,"In the booking system case, a free trial leaves something out because booking by phone still works."
+R069,development,booking system,Technology adoption,The booking system came up in another class too.
+R070,development,booking system,Technology adoption,I liked the discussion of a free trial.
+R071,validation,translation tool,Technology adoption,What is the difference between a trial and repeat use in the translation tool discussion?
+R072,validation,translation tool,Technology adoption,I can’t tell whether a trial means the same thing as repeat use.
+R073,validation,translation tool,Technology adoption,"I get the definition, but I cannot decide which evidence to use for the translation tool."
+R074,validation,translation tool,Technology adoption,"When I tried the translation tool exercise, I got stuck choosing between a trial and repeat use."
+R075,validation,translation tool,Technology adoption,The diagram for the translation tool went too fast for me to copy the last step.
+R076,validation,translation tool,Technology adoption,Could we have another example of repeat use before we move on?
+R077,validation,translation tool,Technology adoption,Please show how the old glossary is available for free changes the decision. I could not apply the rule on my own.
+R078,validation,translation tool,Technology adoption,"In the translation tool case, a trial leaves something out because the old glossary is available for free."
+R079,validation,translation tool,Technology adoption,The translation tool came up in another class too.
+R080,validation,translation tool,Technology adoption,I liked the discussion of a trial.
+R081,development,club survey,Responsible use,What is the difference between a name and a distinctive quote in the club survey discussion?
+R082,development,club survey,Responsible use,I can’t tell whether a name means the same thing as a distinctive quote.
+R083,development,club survey,Responsible use,"I get the definition, but I cannot decide which evidence to use for the club survey."
+R084,development,club survey,Responsible use,"When I tried the club survey exercise, I got stuck choosing between a name and a distinctive quote."
+R085,development,club survey,Responsible use,The diagram for the club survey went too fast for me to copy the last step.
+R086,development,club survey,Responsible use,Could we have another example of a distinctive quote before we move on?
+R087,development,club survey,Responsible use,Please show how only one club member runs the night shift changes the decision. I could not apply the rule on my own.
+R088,development,club survey,Responsible use,"In the club survey case, a name leaves something out because only one club member runs the night shift."
+R089,development,club survey,Responsible use,The club survey came up in another class too.
+R090,development,club survey,Responsible use,I liked the discussion of a name.
+R091,development,staff poll,Responsible use,What is the difference between an employee name and a unique job title in the staff poll discussion?
+R092,development,staff poll,Responsible use,I can’t tell whether an employee name means the same thing as a unique job title.
+R093,development,staff poll,Responsible use,"I get the definition, but I cannot decide which evidence to use for the staff poll."
+R094,development,staff poll,Responsible use,"When I tried the staff poll exercise, I got stuck choosing between an employee name and a unique job title."
+R095,development,staff poll,Responsible use,The diagram for the staff poll went too fast for me to copy the last step.
+R096,development,staff poll,Responsible use,Could we have another example of a unique job title before we move on?
+R097,development,staff poll,Responsible use,Please show how the title identifies its holder changes the decision. I could not apply the rule on my own.
+R098,development,staff poll,Responsible use,"In the staff poll case, an employee name leaves something out because the title identifies its holder."
+R099,development,staff poll,Responsible use,The staff poll came up in another class too.
+R100,development,staff poll,Responsible use,I liked the discussion of an employee name.
+R101,development,mentoring form,Responsible use,What is the difference between an email address and an uncommon project in the mentoring form discussion?
+R102,development,mentoring form,Responsible use,I can’t tell whether an email address means the same thing as an uncommon project.
+R103,development,mentoring form,Responsible use,"I get the definition, but I cannot decide which evidence to use for the mentoring form."
+R104,development,mentoring form,Responsible use,"When I tried the mentoring form exercise, I got stuck choosing between an email address and an uncommon project."
+R105,development,mentoring form,Responsible use,The diagram for the mentoring form went too fast for me to copy the last step.
+R106,development,mentoring form,Responsible use,Could we have another example of an uncommon project before we move on?
+R107,development,mentoring form,Responsible use,Please show how the project appears in a public portfolio changes the decision. I could not apply the rule on my own.
+R108,development,mentoring form,Responsible use,"In the mentoring form case, an email address leaves something out because the project appears in a public portfolio."
+R109,development,mentoring form,Responsible use,The mentoring form came up in another class too.
+R110,development,mentoring form,Responsible use,I liked the discussion of an email address.
+R111,validation,workshop survey,Responsible use,What is the difference between a name and a quoted incident in the workshop survey discussion?
+R112,validation,workshop survey,Responsible use,I can’t tell whether a name means the same thing as a quoted incident.
+R113,validation,workshop survey,Responsible use,"I get the definition, but I cannot decide which evidence to use for the workshop survey."
+R114,validation,workshop survey,Responsible use,"When I tried the workshop survey exercise, I got stuck choosing between a name and a quoted incident."
+R115,validation,workshop survey,Responsible use,The diagram for the workshop survey went too fast for me to copy the last step.
+R116,validation,workshop survey,Responsible use,Could we have another example of a quoted incident before we move on?
+R117,validation,workshop survey,Responsible use,Please show how only one person reported the incident changes the decision. I could not apply the rule on my own.
+R118,validation,workshop survey,Responsible use,"In the workshop survey case, a name leaves something out because only one person reported the incident."
+R119,validation,workshop survey,Responsible use,The workshop survey came up in another class too.
+R120,validation,workshop survey,Responsible use,I liked the discussion of a name.
+R121,test,clinic scanner,Technology readiness,The scanner worked in the lab because the technician could hold the lighting steady. A clinic pilot would test what happens at a busy desk.
+R122,test,clinic scanner,Technology readiness,I cannot decide whether one afternoon in the clinic is enough to recommend deployment.
+R123,test,clinic scanner,Technology readiness,"I get the stages on the slide, but I got stuck choosing the next test for the scanner."
+R124,test,clinic scanner,Technology readiness,What is the difference between a field pilot and a demonstration for visitors?
+R125,test,clinic scanner,Technology readiness,I still mix up pilot and prototype. Could we have a side-by-side example?
+R126,test,clinic scanner,Technology readiness,We went too fast through the last two readiness levels.
+R127,test,clinic scanner,Technology readiness,Please show one more case where the pilot changed the decision.
+R128,test,clinic scanner,Technology readiness,"If that scanner were mine, I would be staring at the blank next-step box."
+R129,test,clinic scanner,Technology readiness,I understand the entire lecture.
+R130,test,clinic scanner,Technology readiness,The size of the scanner surprised me.
+R131,test,library booking app,Technology adoption,A sign-up measures a trial. A renewal is better evidence because the user chose to keep using the service.
+R132,test,library booking app,Technology adoption,What is the difference between trying the library app once and adopting it?
+R133,test,library booking app,Technology adoption,I still mix up adoption and initial interest.
+R134,test,library booking app,Technology adoption,I cannot decide which metric to show the library director.
+R135,test,library booking app,Technology adoption,I got stuck selecting a measure when the app was free and had no renewals.
+R136,test,library booking app,Technology adoption,The section about switching costs went too fast. Please share the slide again.
+R137,test,library booking app,Technology adoption,"By the time I copied the chart, the next one was already on screen."
+R138,test,library booking app,Technology adoption,Could we have a worked example for users who sign up and never return?
+R139,test,library booking app,Technology adoption,The library story reminded me of orientation.
+R140,test,library booking app,Technology adoption,A reminder is useful because it is useful.
+R141,test,night studio survey,Responsible use,Removing names leaves a risk because a quote about the only night shift can identify its author.
+R142,test,night studio survey,Responsible use,I cannot decide which detail to cut from the night studio comment.
+R143,test,night studio survey,Responsible use,I got stuck editing the quotation when the unusual event was also the point of the comment.
+R144,test,night studio survey,Responsible use,What is the difference between giving consent to collect a comment and permission to show it?
+R145,test,night studio survey,Responsible use,Please show an example of asking permission before displaying a quote.
+R146,test,night studio survey,Responsible use,Could we have a checklist for shortening identifying details?
+R147,test,night studio survey,Responsible use,The quoted examples went too fast for me.
+R148,test,night studio survey,Responsible use,"Everyone knew whose paint spill it was, even after the roster disappeared."
+R149,test,night studio survey,Responsible use,The survey slide looked familiar.
+R150,test,night studio survey,Responsible use,No questions today.

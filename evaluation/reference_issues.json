@@ -1,0 +1,17 @@
+{
+  "Technology readiness": [
+    "application",
+    "concept",
+    "help"
+  ],
+  "Technology adoption": [
+    "concept",
+    "application",
+    "pace",
+    "help"
+  ],
+  "Responsible use": [
+    "application",
+    "help"
+  ]
+}

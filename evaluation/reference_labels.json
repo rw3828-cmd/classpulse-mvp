@@ -1,0 +1,406 @@
+{
+  "R001": [
+    "concept"
+  ],
+  "R002": [
+    "concept"
+  ],
+  "R003": [
+    "application"
+  ],
+  "R004": [
+    "application"
+  ],
+  "R005": [
+    "pace"
+  ],
+  "R006": [
+    "help"
+  ],
+  "R007": [
+    "help",
+    "application"
+  ],
+  "R008": [
+    "comprehension"
+  ],
+  "R009": [],
+  "R010": [],
+  "R011": [
+    "concept"
+  ],
+  "R012": [
+    "concept"
+  ],
+  "R013": [
+    "application"
+  ],
+  "R014": [
+    "application"
+  ],
+  "R015": [
+    "pace"
+  ],
+  "R016": [
+    "help"
+  ],
+  "R017": [
+    "help",
+    "application"
+  ],
+  "R018": [
+    "comprehension"
+  ],
+  "R019": [],
+  "R020": [],
+  "R021": [
+    "concept"
+  ],
+  "R022": [
+    "concept"
+  ],
+  "R023": [
+    "application"
+  ],
+  "R024": [
+    "application"
+  ],
+  "R025": [
+    "pace"
+  ],
+  "R026": [
+    "help"
+  ],
+  "R027": [
+    "help",
+    "application"
+  ],
+  "R028": [
+    "comprehension"
+  ],
+  "R029": [],
+  "R030": [],
+  "R031": [
+    "concept"
+  ],
+  "R032": [
+    "concept"
+  ],
+  "R033": [
+    "application"
+  ],
+  "R034": [
+    "application"
+  ],
+  "R035": [
+    "pace"
+  ],
+  "R036": [
+    "help"
+  ],
+  "R037": [
+    "help",
+    "application"
+  ],
+  "R038": [
+    "comprehension"
+  ],
+  "R039": [],
+  "R040": [],
+  "R041": [
+    "concept"
+  ],
+  "R042": [
+    "concept"
+  ],
+  "R043": [
+    "application"
+  ],
+  "R044": [
+    "application"
+  ],
+  "R045": [
+    "pace"
+  ],
+  "R046": [
+    "help"
+  ],
+  "R047": [
+    "help",
+    "application"
+  ],
+  "R048": [
+    "comprehension"
+  ],
+  "R049": [],
+  "R050": [],
+  "R051": [
+    "concept"
+  ],
+  "R052": [
+    "concept"
+  ],
+  "R053": [
+    "application"
+  ],
+  "R054": [
+    "application"
+  ],
+  "R055": [
+    "pace"
+  ],
+  "R056": [
+    "help"
+  ],
+  "R057": [
+    "help",
+    "application"
+  ],
+  "R058": [
+    "comprehension"
+  ],
+  "R059": [],
+  "R060": [],
+  "R061": [
+    "concept"
+  ],
+  "R062": [
+    "concept"
+  ],
+  "R063": [
+    "application"
+  ],
+  "R064": [
+    "application"
+  ],
+  "R065": [
+    "pace"
+  ],
+  "R066": [
+    "help"
+  ],
+  "R067": [
+    "help",
+    "application"
+  ],
+  "R068": [
+    "comprehension"
+  ],
+  "R069": [],
+  "R070": [],
+  "R071": [
+    "concept"
+  ],
+  "R072": [
+    "concept"
+  ],
+  "R073": [
+    "application"
+  ],
+  "R074": [
+    "application"
+  ],
+  "R075": [
+    "pace"
+  ],
+  "R076": [
+    "help"
+  ],
+  "R077": [
+    "help",
+    "application"
+  ],
+  "R078": [
+    "comprehension"
+  ],
+  "R079": [],
+  "R080": [],
+  "R081": [
+    "concept"
+  ],
+  "R082": [
+    "concept"
+  ],
+  "R083": [
+    "application"
+  ],
+  "R084": [
+    "application"
+  ],
+  "R085": [
+    "pace"
+  ],
+  "R086": [
+    "help"
+  ],
+  "R087": [
+    "help",
+    "application"
+  ],
+  "R088": [
+    "comprehension"
+  ],
+  "R089": [],
+  "R090": [],
+  "R091": [
+    "concept"
+  ],
+  "R092": [
+    "concept"
+  ],
+  "R093": [
+    "application"
+  ],
+  "R094": [
+    "application"
+  ],
+  "R095": [
+    "pace"
+  ],
+  "R096": [
+    "help"
+  ],
+  "R097": [
+    "help",
+    "application"
+  ],
+  "R098": [
+    "comprehension"
+  ],
+  "R099": [],
+  "R100": [],
+  "R101": [
+    "concept"
+  ],
+  "R102": [
+    "concept"
+  ],
+  "R103": [
+    "application"
+  ],
+  "R104": [
+    "application"
+  ],
+  "R105": [
+    "pace"
+  ],
+  "R106": [
+    "help"
+  ],
+  "R107": [
+    "help",
+    "application"
+  ],
+  "R108": [
+    "comprehension"
+  ],
+  "R109": [],
+  "R110": [],
+  "R111": [
+    "concept"
+  ],
+  "R112": [
+    "concept"
+  ],
+  "R113": [
+    "application"
+  ],
+  "R114": [
+    "application"
+  ],
+  "R115": [
+    "pace"
+  ],
+  "R116": [
+    "help"
+  ],
+  "R117": [
+    "help",
+    "application"
+  ],
+  "R118": [
+    "comprehension"
+  ],
+  "R119": [],
+  "R120": [],
+  "R121": [
+    "comprehension"
+  ],
+  "R122": [
+    "application"
+  ],
+  "R123": [
+    "application"
+  ],
+  "R124": [
+    "concept"
+  ],
+  "R125": [
+    "concept",
+    "help"
+  ],
+  "R126": [
+    "pace"
+  ],
+  "R127": [
+    "help"
+  ],
+  "R128": [
+    "application"
+  ],
+  "R129": [],
+  "R130": [],
+  "R131": [
+    "comprehension"
+  ],
+  "R132": [
+    "concept"
+  ],
+  "R133": [
+    "concept"
+  ],
+  "R134": [
+    "application"
+  ],
+  "R135": [
+    "application"
+  ],
+  "R136": [
+    "pace",
+    "help"
+  ],
+  "R137": [
+    "pace"
+  ],
+  "R138": [
+    "help"
+  ],
+  "R139": [],
+  "R140": [],
+  "R141": [
+    "comprehension"
+  ],
+  "R142": [
+    "application"
+  ],
+  "R143": [
+    "application"
+  ],
+  "R144": [
+    "concept"
+  ],
+  "R145": [
+    "help"
+  ],
+  "R146": [
+    "help"
+  ],
+  "R147": [
+    "pace"
+  ],
+  "R148": [
+    "comprehension"
+  ],
+  "R149": [],
+  "R150": []
+}

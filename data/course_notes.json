@@ -1,0 +1,51 @@
+{
+  "Technology readiness": {
+    "note": "A lab demonstration shows that a concept can work under controlled conditions. A field pilot tests performance in the setting where an organization plans to use it.",
+    "anchor": [
+      "lab",
+      "field",
+      "pilot",
+      "prototype",
+      "demonstration",
+      "operating conditions",
+      "deployment"
+    ],
+    "explain": "Compare a lab result with evidence from a field pilot. Ask which claim each result supports.",
+    "example": "Give students two pilot reports and ask which result would justify a larger trial.",
+    "question": "What evidence would you ask for before moving this prototype into a field pilot?"
+  },
+  "Technology adoption": {
+    "note": "Adoption depends on whether intended users see a reason to switch and can fit a technology into their routines. Sign-ups and technical performance alone do not establish continued use.",
+    "anchor": [
+      "adoption",
+      "switch",
+      "trial",
+      "sign-up",
+      "renew",
+      "repeat use",
+      "routine",
+      "retention",
+      "using"
+    ],
+    "explain": "Draw the path from first trial to repeat use. Ask where the evidence stops.",
+    "example": "Compare two products with equal sign-ups and different renewal rates. Ask which one has stronger evidence of adoption.",
+    "question": "Which observation would show that people kept using the product after the trial?"
+  },
+  "Responsible use": {
+    "note": "Purpose limitation means collecting only information needed for a stated use. Combining attributes or quoting a distinctive event can identify someone even after names are removed. People should know who sees their words.",
+    "anchor": [
+      "identif",
+      "name",
+      "consent",
+      "permission",
+      "privacy",
+      "quote",
+      "collect",
+      "attribute",
+      "purpose"
+    ],
+    "explain": "Show how a distinctive quotation can identify a speaker after names are removed.",
+    "example": "Give the class a fictional feedback form and let them cross out fields the stated purpose does not require.",
+    "question": "Which detail would you remove before showing this comment to a class, and why?"
+  }
+}
