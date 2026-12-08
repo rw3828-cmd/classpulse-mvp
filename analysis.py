@@ -7,6 +7,7 @@ import urllib.error
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
+from signals import classify
 
 ROOT = Path(__file__).resolve().parent
 NOTES = json.loads((ROOT / 'data/course_notes.json').read_text())
@@ -76,10 +77,12 @@ def checked(items, rows):
     return result
 
 
-def analyze(rows, engine='Local rules'):
+def analyze(rows, engine='Local classifier'):
     if not rows:
         return []
-    if engine in ('Local rules', 'Keyword baseline'):
+    if engine in ('Local classifier', 'Local rules'):
+        return checked([item for row in rows for item in classify(row)], rows)
+    if engine in ('Original rules', 'Keyword baseline'):
         return checked([e for r in rows for e in local_labels(r, engine == 'Keyword baseline')], rows)
     if engine not in ('Claude structured', 'Claude baseline'):
         raise ValueError('Unknown analysis engine.')

@@ -39,7 +39,7 @@ if view == 'Student reflection':
 
 st.subheader('Before the next class')
 st.write(note['note'])
-engines = ['Local rules']
+engines = ['Local classifier']
 if os.getenv('ANTHROPIC_API_KEY') and os.getenv('ANTHROPIC_MODEL'):
     engines.append('Claude structured')
 engine = st.selectbox('Analysis method', engines)

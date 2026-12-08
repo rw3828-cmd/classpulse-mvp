@@ -1,0 +1,293 @@
+{
+  "test": "new_evaluation.csv",
+  "metrics": {
+    "Original rules": {
+      "n": 90,
+      "exact": 28,
+      "accuracy": 0.3111111111111111,
+      "macro_f1": 0.4845086572640752,
+      "tp": 33,
+      "fp": 9,
+      "fn": 57,
+      "precision": 0.7857142857142857,
+      "recall": 0.36666666666666664,
+      "labels": {
+        "concept": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 10,
+          "f1": 0.5185185185185185
+        },
+        "application": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 10,
+          "f1": 0.6153846153846154
+        },
+        "pace": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 13,
+          "f1": 0.38461538461538464
+        },
+        "help": {
+          "tp": 10,
+          "fp": 2,
+          "fn": 12,
+          "f1": 0.5882352941176471
+        },
+        "comprehension": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 12,
+          "f1": 0.3157894736842105
+        }
+      },
+      "card_tp": 10,
+      "card_fp": 1,
+      "card_fn": 14
+    },
+    "Local classifier": {
+      "n": 90,
+      "exact": 82,
+      "accuracy": 0.9111111111111111,
+      "macro_f1": 0.9478991596638655,
+      "tp": 83,
+      "fp": 1,
+      "fn": 7,
+      "precision": 0.9880952380952381,
+      "recall": 0.9222222222222223,
+      "labels": {
+        "concept": {
+          "tp": 17,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "application": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 2,
+          "f1": 0.9411764705882353
+        },
+        "pace": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 2,
+          "f1": 0.9411764705882353
+        },
+        "help": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "comprehension": {
+          "tp": 12,
+          "fp": 1,
+          "fn": 3,
+          "f1": 0.8571428571428571
+        }
+      },
+      "card_tp": 22,
+      "card_fp": 0,
+      "card_fn": 2
+    }
+  },
+  "batches": [
+    {
+      "batch": "1-1",
+      "expected": [
+        "concept",
+        "help",
+        "pace"
+      ],
+      "Original rules": [
+        "help"
+      ],
+      "Local classifier": [
+        "concept",
+        "help",
+        "pace"
+      ]
+    },
+    {
+      "batch": "1-2",
+      "expected": [
+        "concept",
+        "pace"
+      ],
+      "Original rules": [
+        "concept"
+      ],
+      "Local classifier": [
+        "concept",
+        "pace"
+      ]
+    },
+    {
+      "batch": "1-3",
+      "expected": [
+        "application",
+        "help"
+      ],
+      "Original rules": [
+        "application",
+        "help"
+      ],
+      "Local classifier": [
+        "application",
+        "help"
+      ]
+    },
+    {
+      "batch": "2-1",
+      "expected": [
+        "application",
+        "concept",
+        "help",
+        "pace"
+      ],
+      "Original rules": [
+        "pace"
+      ],
+      "Local classifier": [
+        "concept",
+        "help",
+        "pace"
+      ]
+    },
+    {
+      "batch": "2-2",
+      "expected": [
+        "application",
+        "help"
+      ],
+      "Original rules": [
+        "application",
+        "concept",
+        "help"
+      ],
+      "Local classifier": [
+        "application",
+        "help"
+      ]
+    },
+    {
+      "batch": "2-3",
+      "expected": [
+        "application",
+        "concept",
+        "help"
+      ],
+      "Original rules": [],
+      "Local classifier": [
+        "concept",
+        "help"
+      ]
+    },
+    {
+      "batch": "3-1",
+      "expected": [
+        "concept",
+        "help",
+        "pace"
+      ],
+      "Original rules": [],
+      "Local classifier": [
+        "concept",
+        "help",
+        "pace"
+      ]
+    },
+    {
+      "batch": "3-2",
+      "expected": [
+        "application",
+        "pace"
+      ],
+      "Original rules": [
+        "pace"
+      ],
+      "Local classifier": [
+        "application",
+        "pace"
+      ]
+    },
+    {
+      "batch": "3-3",
+      "expected": [
+        "application",
+        "concept",
+        "help"
+      ],
+      "Original rules": [
+        "concept",
+        "help"
+      ],
+      "Local classifier": [
+        "application",
+        "concept",
+        "help"
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "id": "N013",
+      "reference": [],
+      "predicted": [
+        "comprehension"
+      ]
+    },
+    {
+      "id": "N017",
+      "reference": [
+        "pace"
+      ],
+      "predicted": []
+    },
+    {
+      "id": "N033",
+      "reference": [
+        "application"
+      ],
+      "predicted": []
+    },
+    {
+      "id": "N051",
+      "reference": [
+        "comprehension"
+      ],
+      "predicted": []
+    },
+    {
+      "id": "N055",
+      "reference": [
+        "application"
+      ],
+      "predicted": []
+    },
+    {
+      "id": "N067",
+      "reference": [
+        "comprehension"
+      ],
+      "predicted": []
+    },
+    {
+      "id": "N068",
+      "reference": [
+        "pace"
+      ],
+      "predicted": []
+    },
+    {
+      "id": "N078",
+      "reference": [
+        "comprehension"
+      ],
+      "predicted": []
+    }
+  ]
+}

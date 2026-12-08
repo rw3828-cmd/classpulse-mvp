@@ -1,0 +1,241 @@
+id,batch,topic,text,labels
+X001,REA1,Technology readiness,I got stuck choosing a field metric. Please share the completed rubric.,application help
+X002,REA1,Technology readiness,I ran out of options for testing the robot without shutting down the depot.,application
+X003,REA1,Technology readiness,The word “validated” keeps throwing me. In the lab or at the customer site?,concept
+X004,REA1,Technology readiness,I'm confused about “demonstrated.” We were on the next slide before I could mark the definition.,concept pace
+X005,REA1,Technology readiness,A demo can prove that the mechanism moves once. Repeated runs tell us whether it jams.,comprehension
+X006,REA1,Technology readiness,Can you explain the choice you made for the freezer case once more?,help
+X007,REA1,Technology readiness,"At my station I could describe both tests, then had no idea which one to fund.",application
+X008,REA1,Technology readiness,Same answer as last week.,
+X009,REA1,Technology readiness,The table disappeared before I reached the bottom line.,pace
+X010,REA1,Technology readiness,The test video went too fast. Would you post a slower copy?,help pace
+X011,REA2,Technology readiness,I can tell the bench result is limited because the lab holds light steady. I can't pick the next field setting.,application comprehension
+X012,REA2,Technology readiness,We spent ages on the demo and barely a minute interpreting the results.,pace
+X013,REA2,Technology readiness,I'm pretty sure I understood all of it.,
+X014,REA2,Technology readiness,I put the restaurant trial after the kitchen mock-up since real orders arrive in bursts.,comprehension
+X015,REA2,Technology readiness,The field log matters because humidity changes the sensor readings outdoors.,comprehension
+X016,REA2,Technology readiness,What puts an experiment in the “relevant environment” category?,concept
+X017,REA2,Technology readiness,I don't follow why a real factory can be a controlled setting.,concept
+X018,REA2,Technology readiness,I couldn't choose between the two testing budgets. Could we see a worked budget in class?,application help
+X019,REA2,Technology readiness,Ten readiness levels in that little stretch felt rushed.,pace
+X020,REA2,Technology readiness,The guest instructor made class enjoyable today.,
+X021,REA3,Technology readiness,I could recite the nine levels but couldn't place our greenhouse device on any of them.,application
+X022,REA3,Technology readiness,A prototype that works on the bench can still fail in a hot truck. That truck is the test I’d want next.,comprehension
+X023,REA3,Technology readiness,I used to mix up repeats with replications. Running a second site checks whether the result travels beyond one setup.,comprehension
+X024,REA3,Technology readiness,"When you said level seven, was that about the device or the whole system?",concept
+X025,REA3,Technology readiness,The warehouse video was my favorite part.,
+X026,REA3,Technology readiness,The vibration rig worked in the lab because the load was fixed. A bridge pilot would add variable traffic.,comprehension
+X027,REA3,Technology readiness,I didn't get stuck on the lab exercise this time.,
+X028,REA3,Technology readiness,You changed slides halfway through my first row of notes.,pace
+X029,REA3,Technology readiness,Factory trials add noise and dust that the clean-room experiment left out.,comprehension
+X030,REA3,Technology readiness,My proposed next step for the turbine is still a question mark.,application
+X031,REA4,Technology readiness,A short practice sheet for this topic would help me prepare. Could you post one?,help
+X032,REA4,Technology readiness,I have seen a similar sensor at home.,
+X033,REA4,Technology readiness,Please share a blank version of the site test plan.,help
+X034,REA4,Technology readiness,I’m confused about whether the scale measures reliability or progress.,concept
+X035,REA4,Technology readiness,I thought testing at a partner site counted as deployment. Does it?,concept
+X036,REA4,Technology readiness,"What's meant by ""operational"" in the last row?",concept
+X037,REA4,Technology readiness,Where does a demo end and a field test begin?,concept
+X038,REA4,Technology readiness,Finishing assembly is one milestone. Keeping the device running through a winter shift is another test.,comprehension
+X039,REA4,Technology readiness,I don't see how a simulation differs from a bench test. Could you draw those two setups?,concept help
+X040,REA4,Technology readiness,I know what field validation means. On the water sensor case I left the evidence column blank.,application
+X041,REA5,Technology readiness,"I couldn't assign the robot a level, and the countdown ended before I had read its field notes.",application pace
+X042,REA5,Technology readiness,I cannot decide which site should get the first trial unit.,application
+X043,REA5,Technology readiness,I took a picture of the last slide.,
+X044,REA5,Technology readiness,"If the test passed once, why do the slides still call this early-stage?",concept
+X045,REA5,Technology readiness,A field pilot could expose failures during rain. Could we have a sample weather log?,comprehension help
+X046,REA5,Technology readiness,I like the prototype because it looks like a little suitcase.,
+X047,REA5,Technology readiness,I was excited to hear about drones.,
+X048,REA5,Technology readiness,No need to slow down next class. Today’s speed suited me.,
+X049,REA5,Technology readiness,I still mix up a proof of concept with a pilot.,concept
+X050,REA5,Technology readiness,Choosing whether to go outdoors with just two clean runs was beyond me.,application
+X051,REA6,Technology readiness,My table had the blue packet.,
+X052,REA6,Technology readiness,Can we use an example from a rural clinic next time?,help
+X053,REA6,Technology readiness,I still mix up verification and validation. Please show them on the same project.,concept help
+X054,REA6,Technology readiness,Could someone walk us through the worked answer after class?,help
+X055,REA6,Technology readiness,Would you post the two factory clips side by side?,help
+X056,REA6,Technology readiness,"I was confused before class. The paired examples cleared that up, and I have no questions now.",
+X057,REA6,Technology readiness,We should test on the conveyor because the lab setup never shook the camera.,comprehension
+X058,REA6,Technology readiness,I finished early because I had seen the pilot video already.,
+X059,REA6,Technology readiness,I can't decide how many wet-weather runs would count as enough.,application
+X060,REA6,Technology readiness,I was still sketching the rig after everyone had turned to the field results.,pace
+X061,REA7,Technology readiness,I'd like a copy of the trial checklist to work through at home.,help
+X062,REA7,Technology readiness,The rubric is fine in theory. Which box to tick for our freezer is where I lost it.,application
+X063,REA7,Technology readiness,Please show the original test sheet next week.,help
+X064,REA7,Technology readiness,“Please show your evidence” was the heading on the worksheet.,
+X065,REA7,Technology readiness,Our exercise ended while we were still reading the instructions.,pace
+X066,REA7,Technology readiness,I read both slides twice and prototype still means pilot to me.,concept
+X067,REA7,Technology readiness,What is the difference between technical maturity and commercial readiness?,concept
+X068,REA7,Technology readiness,"I would love one more round with the colored voting cards, please.",help
+X069,REA7,Technology readiness,Nothing to add about this lecture.,
+X070,REA7,Technology readiness,Is “proven” the same as “ready to scale”? I also cannot decide which test the board should approve.,application concept
+X071,REA8,Technology readiness,Could we have the annotated readiness ladder from class?,help
+X072,REA8,Technology readiness,I struggled to apply the ladder to software that changes every week.,application
+X073,REA8,Technology readiness,I couldn't keep up once we hit the gray area between stages.,pace
+X074,REA8,Technology readiness,I liked the green prototype better.,
+X075,REA8,Technology readiness,What is the difference between stage six and seven? That part flew by. Could we go over the diagram again?,concept help pace
+X076,REA8,Technology readiness,A field pilot adds actual operators to the test. The closing slides were too quick to copy.,comprehension pace
+X077,REA8,Technology readiness,The pilot with night workers tested the intended setting. The daytime demo only established basic function.,comprehension
+X078,REA8,Technology readiness,Someone at the next table said “too fast.” The pace worked for me.,
+X079,REA8,Technology readiness,The last few slides went too fast for me to take notes.,pace
+X080,REA8,Technology readiness,It felt like the last part was on double speed.,pace
+X081,ADO1,Technology adoption,I stayed for the whole discussion.,
+X082,ADO1,Technology adoption,Which cohort do lapsed users belong to? That slide flew by. Can we revisit the diagram?,concept help pace
+X083,ADO1,Technology adoption,Does a free renewal count as paying adoption? Could we have an example of that?,concept help
+X084,ADO1,Technology adoption,I like using the app because its icon is purple.,
+X085,ADO1,Technology adoption,I have no questions this week.,
+X086,ADO1,Technology adoption,I used to be confused about the spike. It came from first-time trials; almost none of those accounts renewed.,comprehension
+X087,ADO1,Technology adoption,"Switching means learning new routines, even with a free app. The instructor moved through that example too quickly.",comprehension pace
+X088,ADO1,Technology adoption,Could you post the solutions for the bus app activity?,help
+X089,ADO1,Technology adoption,I'm confused by the phrase “early majority.”,concept
+X090,ADO1,Technology adoption,Please share the funnel slide. It went too fast for me to copy.,help pace
+X091,ADO2,Technology adoption,I'm confused by the flat segment in the curve. Please show how it was calculated.,concept help
+X092,ADO2,Technology adoption,I knew what repeat use meant. Measuring it in a service used once a year had me stumped.,application
+X093,ADO2,Technology adoption,I struggled to use the curve for a campus service nobody pays for.,application
+X094,ADO2,Technology adoption,I don't know what counts as an active merchant and I can't choose a metric for the farmers market.,application concept
+X095,ADO2,Technology adoption,The jump from the first chart to the fourth left me copying blindly.,pace
+X096,ADO2,Technology adoption,I have two different definitions of habit in my notes and they seem incompatible.,concept
+X097,ADO2,Technology adoption,What is the difference between initial uptake and adoption over time?,concept
+X098,ADO2,Technology adoption,I left the recommendation for the restaurant app empty.,application
+X099,ADO2,Technology adoption,People coming back after the free rides end gives the transit agency stronger evidence of a habit.,comprehension
+X100,ADO2,Technology adoption,Can we see a worked example where a free trial ends badly?,help
+X101,ADO3,Technology adoption,Does a one-time payment say anything about continued use?,concept
+X102,ADO3,Technology adoption,Our table had just opened the file when time was called.,pace
+X103,ADO3,Technology adoption,No idea how I'd get our reception staff to swap out their current process.,application
+X104,ADO3,Technology adoption,Our task card said “Please share your numbers.” We finished it.,
+X105,ADO3,Technology adoption,I would separate new and returning readers. Otherwise a growing ad budget could hide churn.,comprehension
+X106,ADO3,Technology adoption,I can read a funnel but couldn't construct one from the store logs.,application
+X107,ADO3,Technology adoption,We say “active users” a lot. What activity qualifies?,concept
+X108,ADO3,Technology adoption,Could we have a copy of the adoption curve with the segment names?,help
+X109,ADO3,Technology adoption,The app loaded too fast for the timer in the video to register.,
+X110,ADO3,Technology adoption,A retention chart makes sense until I have to pick the starting week myself.,application
+X111,ADO4,Technology adoption,"No need to explain adoption again, thanks.",
+X112,ADO4,Technology adoption,I could barely keep up with all the dates on the funnel.,pace
+X113,ADO4,Technology adoption,I can't tell whether usage frequency and retention mean the same thing.,concept
+X114,ADO4,Technology adoption,A user who keeps the app installed but books every trip by phone hasn't changed her routine.,comprehension
+X115,ADO4,Technology adoption,"I still mix up downloads and active users, and the slide went by before I could write down either definition.",concept pace
+X116,ADO4,Technology adoption,The notes use “switch” twice. Can a user keep both apps and still have switched?,concept
+X117,ADO4,Technology adoption,I can't decide whether the extra onboarding email is worth testing.,application
+X118,ADO4,Technology adoption,I was on the trial cohort while the instructor had moved on to renewals.,pace
+X119,ADO4,Technology adoption,We lingered on sign-ups and rushed through the part on habit.,pace
+X120,ADO4,Technology adoption,Renewals matter because the customer has to choose again. I still couldn't set a target for our pilot.,application comprehension
+X121,ADO5,Technology adoption,The pen barely touched my notebook before the adoption curve vanished.,pace
+X122,ADO5,Technology adoption,The first week is weak evidence because using the app was required then.,comprehension
+X123,ADO5,Technology adoption,I cannot decide which metric the bus company should track after launch.,application
+X124,ADO5,Technology adoption,I couldn't work out what to do with customers who paused a membership.,application
+X125,ADO5,Technology adoption,Can you explain the dip in the Thursday cohort again?,help
+X126,ADO5,Technology adoption,I think I got it.,
+X127,ADO5,Technology adoption,The switch-cost section was over in a flash.,pace
+X128,ADO5,Technology adoption,Adoption depends on workflow fit because staff won't keep using a screen that slows checkout.,comprehension
+X129,ADO5,Technology adoption,In our transit example I couldn't choose whether to count riders or rides.,application
+X130,ADO5,Technology adoption,Does having an account already make a person an adopter?,concept
+X131,ADO6,Technology adoption,I’d like a slower recording of the chart walkthrough to review at home.,help
+X132,ADO6,Technology adoption,A promotion can inflate sign-ups without changing habits. Could we see numbers from after the promotion?,comprehension help
+X133,ADO6,Technology adoption,I got stuck dividing the cohorts. We were already reviewing answers when I finally opened the worksheet.,application pace
+X134,ADO6,Technology adoption,Our team liked the final vote.,
+X135,ADO6,Technology adoption,The case had a good title.,
+X136,ADO6,Technology adoption,I can spot early adopters in the example. With our game users I just guessed.,application
+X137,ADO6,Technology adoption,"When a trial is mandatory for staff, does it count as people adopting the tool?",concept
+X138,ADO6,Technology adoption,I had to guess which week to start the comparison. I'd welcome a practice exercise with an answer key.,application help
+X139,ADO6,Technology adoption,I still mix up retention and repeat purchase.,concept
+X140,ADO6,Technology adoption,I'm fuzzy on why adoption and diffusion get two separate curves.,concept
+X141,ADO7,Technology adoption,The funnel slide was bright orange.,
+X142,ADO7,Technology adoption,"One renewal gives better evidence of continued demand than a free sign-up, though it says little about next year.",comprehension
+X143,ADO7,Technology adoption,"Our two apps had equal installs, but only one had users returning after the coupon expired.",comprehension
+X144,ADO7,Technology adoption,A trial can look popular because the first month costs nothing. Renewals tell us who stayed.,comprehension
+X145,ADO7,Technology adoption,There was no pause to read the axes before we discussed the drop.,pace
+X146,ADO7,Technology adoption,Could the next reading include a real enrollment funnel?,help
+X147,ADO7,Technology adoption,Please share the small example cohort table.,help
+X148,ADO7,Technology adoption,My favorite apps are mostly free.,
+X149,ADO7,Technology adoption,The retention example moved too fast for me.,pace
+X150,ADO7,Technology adoption,A big launch crowd can disappear next week. I’d compare the same users across weeks.,comprehension
+X151,ADO8,Technology adoption,We didn't get stuck during the trial example.,
+X152,ADO8,Technology adoption,I cannot decide how to count annual users. Could you work one through on the board?,application help
+X153,ADO8,Technology adoption,A team can stick with an old workflow even when the new tool is faster; switching still costs training time.,comprehension
+X154,ADO8,Technology adoption,I got stuck selecting a denominator for returning library users.,application
+X155,ADO8,Technology adoption,I liked the example about bike rentals.,
+X156,ADO8,Technology adoption,Please show a small-business case next time.,help
+X157,ADO8,Technology adoption,I already had the student bus app.,
+X158,ADO8,Technology adoption,That five-minute exercise needed another couple of minutes.,pace
+X159,ADO8,Technology adoption,It's not confusing anymore. The second example helped.,
+X160,ADO8,Technology adoption,I was never sure what the x-axis in the chasm chart stood for.,concept
+X161,RES1,Responsible use,I used to be confused by consent. I am comfortable with the vocabulary now.,
+X162,RES1,Responsible use,Who counts as “the audience” when only the teaching assistants see a quote?,concept
+X163,RES1,Responsible use,I can't decide whether displaying only the department would be safe for the night crew.,application
+X164,RES1,Responsible use,Could we have the redacted version to compare with our own?,help
+X165,RES1,Responsible use,The recording wasn't too fast. Today's pace worked for me.,
+X166,RES1,Responsible use,Could somebody walk through the access list with us?,help
+X167,RES1,Responsible use,Consent to answer a survey does not automatically cover putting the response on a public slide.,comprehension
+X168,RES1,Responsible use,I'm confused about secondary uses and I hadn't copied the definition when the slide changed.,concept pace
+X169,RES1,Responsible use,The survey example reminded me of orientation.,
+X170,RES1,Responsible use,The quote review went too fast for my group.,pace
+X171,RES2,Responsible use,I couldn't write a notice short enough for a phone screen and clear about the audience.,application
+X172,RES2,Responsible use,I’d like to see a case where the quote had to be dropped altogether.,help
+X173,RES2,Responsible use,Everything clicked for me.,
+X174,RES2,Responsible use,I'd rate today's activity four stars.,
+X175,RES2,Responsible use,We finished with about a minute left.,
+X176,RES2,Responsible use,I got stuck rewriting the night-shift quote. Please show your version.,application help
+X177,RES2,Responsible use,Is a department code an identifier if the department has 200 staff?,concept
+X178,RES2,Responsible use,At first I was confused. Now I can see that the one night-shift volunteer is recognizable from the schedule alone.,comprehension
+X179,RES2,Responsible use,I couldn't keep up while we crossed out identifying details.,pace
+X180,RES2,Responsible use,"I can flag names easily. With a rare job description, I didn't know how to edit it.",application
+X181,RES3,Responsible use,When does a detail count as identifying? I couldn't edit our workshop quote without deleting the main point.,application concept
+X182,RES3,Responsible use,I'd never taken a course in this room before.,
+X183,RES3,Responsible use,Can we try rewriting a feedback prompt in pairs next week?,help
+X184,RES3,Responsible use,"I could explain minimization, then drew a blank designing our own form.",application
+X185,RES3,Responsible use,Would you share the example with the tiny department again?,help
+X186,RES3,Responsible use,I left the retention period empty on the form because I couldn't justify any number.,application
+X187,RES3,Responsible use,I still mix up opt-in and opt-out. Can you explain them with the same form?,concept help
+X188,RES3,Responsible use,What counts as necessary information in an open-ended feedback box?,concept
+X189,RES3,Responsible use,My field list kept growing. I never figured out what the survey actually needed.,application
+X190,RES3,Responsible use,I never got stuck on the redaction exercise.,
+X191,RES4,Responsible use,What is the difference between removing a name and making a response anonymous?,concept
+X192,RES4,Responsible use,The class flew through the small-team example.,pace
+X193,RES4,Responsible use,A notice should name its audience so people know where their comments go. Could we have a sample notice?,comprehension help
+X194,RES4,Responsible use,I needed a little more reading time in the night-shift case.,pace
+X195,RES4,Responsible use,Our transcript has five speakers and no names. I had no idea which lines were safe to show.,application
+X196,RES4,Responsible use,I like the quote because it rhymes.,
+X197,RES4,Responsible use,Deleting a name leaves the rare job title. In a team of three that still points to one person.,comprehension
+X198,RES4,Responsible use,The rare combination of role and shift is a clue even without a roster.,comprehension
+X199,RES4,Responsible use,For the clinic comment I couldn't choose between paraphrasing it and leaving it out.,application
+X200,RES4,Responsible use,I was still underlining the first example as the instructor opened the third.,pace
+X201,RES5,Responsible use,Please share the wording from the last slide.,help
+X202,RES5,Responsible use,I cannot decide what to put in the notice. Is there a model answer you could share?,application help
+X203,RES5,Responsible use,"By the time I finished the quote, the vote had closed.",pace
+X204,RES5,Responsible use,We can remove the age field because designing next week's lesson doesn't require it.,comprehension
+X205,RES5,Responsible use,I couldn't pick a safe excerpt. The vote closed before I read the second option.,application pace
+X206,RES5,Responsible use,Is hiding a name enough to call it anonymous? Could we see two contrasting quotes?,concept help
+X207,RES5,Responsible use,Could you upload a notice written for first-year students?,help
+X208,RES5,Responsible use,"If a name is gone but everyone knows the story, does the form still count as anonymous?",concept
+X209,RES5,Responsible use,"If permission is for one semester, what does deleting the data include?",concept
+X210,RES5,Responsible use,I recognized the example in the reading.,
+X211,RES6,Responsible use,I was note taker for the table.,
+X212,RES6,Responsible use,The words confidential and anonymous are still a blur to me.,concept
+X213,RES6,Responsible use,What does “limited purpose” actually cover? That section felt rushed. Please share the notes.,concept help pace
+X214,RES6,Responsible use,When does a short excerpt become identifying information?,concept
+X215,RES6,Responsible use,We barely paused after the consent diagram.,pace
+X216,RES6,Responsible use,A change in audience matters because permission for a tutor to read a story might not extend to a full class.,comprehension
+X217,RES6,Responsible use,Please show a feedback form with a short consent notice.,help
+X218,RES6,Responsible use,I struggled to apply the rules to a team of only three employees.,application
+X219,RES6,Responsible use,A quote can identify its writer because only one person worked that shift.,comprehension
+X220,RES6,Responsible use,I don't see how a pseudonym and a random row number differ once the key is kept.,concept
+X221,RES7,Responsible use,The last exercise was squeezed into the minute before break.,pace
+X222,RES7,Responsible use,I got stuck redacting a story where the incident itself gave the speaker away.,application
+X223,RES7,Responsible use,A small group can expose a speaker even without names. The last two slides went by too quickly.,comprehension pace
+X224,RES7,Responsible use,I still mix up permission to collect and permission to publish.,concept
+X225,RES7,Responsible use,Can you explain the example about secondary use again?,help
+X226,RES7,Responsible use,I cannot decide which detail to leave out of the practice quote.,application
+X227,RES7,Responsible use,I'm confused about what purpose limitation covers.,concept
+X228,RES7,Responsible use,I can't tell whether consent lasts if the project changes.,concept
+X229,RES7,Responsible use,"A class of forty can still have just one exchange student from that department, so the description matters.",comprehension
+X230,RES7,Responsible use,"I thought we'd need to slow down, but today's timing was fine.",
+X231,RES8,Responsible use,I liked today's small-group discussion.,
+X232,RES8,Responsible use,I froze when it was my turn to paraphrase the student’s comment for a slide.,application
+X233,RES8,Responsible use,I nicknamed our sample form because a plain name looked dull.,
+X234,RES8,Responsible use,Our form used blue text.,
+X235,RES8,Responsible use,Nothing new to flag.,
+X236,RES8,Responsible use,That privacy diagram went too fast. Could you post it for us?,help pace
+X237,RES8,Responsible use,We had about ten seconds to read a full consent notice.,pace
+X238,RES8,Responsible use,A screenshot can outlive the raw form. Telling students about deletion should cover copies too.,comprehension
+X239,RES8,Responsible use,“Can you explain your answer?” was the wording of the survey prompt.,
+X240,RES8,Responsible use,A pseudonym can be traced if someone keeps the matching list. It still needs restricted access.,comprehension

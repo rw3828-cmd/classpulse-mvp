@@ -207,7 +207,7 @@
     }
   },
   {
-    "engine": "Local rules",
+    "engine": "Original rules",
     "split": "test",
     "n": 30,
     "macro_f1": 0.9274725274725274,
@@ -295,6 +295,98 @@
         "Technology adoption": [
           "concept",
           "application",
+          "help"
+        ],
+        "Responsible use": [
+          "application",
+          "help"
+        ]
+      }
+    }
+  },
+  {
+    "engine": "Local classifier",
+    "split": "test",
+    "n": 30,
+    "macro_f1": 0.956043956043956,
+    "per_label": {
+      "concept": {
+        "support": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "application": {
+        "support": 7,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.9230769230769231
+      },
+      "pace": {
+        "support": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "help": {
+        "support": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "comprehension": {
+        "support": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      }
+    },
+    "errors": [
+      {
+        "id": "R128",
+        "expected": [
+          "application"
+        ],
+        "predicted": []
+      },
+      {
+        "id": "R148",
+        "expected": [
+          "comprehension"
+        ],
+        "predicted": []
+      }
+    ],
+    "course_issues": {
+      "matched": 9,
+      "expected": 9,
+      "extra": 0,
+      "recall": 1.0,
+      "found": {
+        "Technology readiness": [
+          "concept",
+          "application",
+          "help"
+        ],
+        "Technology adoption": [
+          "concept",
+          "application",
+          "pace",
           "help"
         ],
         "Responsible use": [

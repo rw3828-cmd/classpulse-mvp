@@ -46,5 +46,5 @@ if __name__ == '__main__':
     p.add_argument('--claude', action='store_true', help='Make paid API calls with explicit configuration')
     p.add_argument('--split', default='test', choices=['development','validation','test'])
     args = p.parse_args()
-    engines = ['Claude baseline','Claude structured'] if args.claude else ['Keyword baseline','Local rules']
+    engines = ['Claude baseline','Claude structured'] if args.claude else ['Keyword baseline','Original rules','Local classifier']
     print(json.dumps([score(e,args.split) for e in engines], indent=2))

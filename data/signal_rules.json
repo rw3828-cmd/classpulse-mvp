@@ -1,0 +1,48 @@
+{
+  "quote": "\u201c[^\u201d\\n]+\u201d|\"[^\"\\n]+\"",
+  "attribution": "\\b(?:the (?:worksheet|slide|form|prompt|heading|task card|example|textbook|case)|(?:classmate|partner|neighbor|neighbour|cashier|colleague)|someone (?:else|at)).{0,65}\\b(?:says?|said|asks?|asked|read|wrote|printed|written|worded)\\b|\\bwas the (?:heading|wording|title)\\b",
+  "recovered": "\\b(?:used to|at first|previously|before (?:today|class)|was confused (?:yesterday|before)|formerly)\\b|\\b(?:finally (?:clicked|made sense)|cleared (?:it|that|things) up|clear (?:to me )?now|no longer|not .{0,20}anymore|not .{0,20}any more|no questions (?:now|left))\\b",
+  "concept": [
+    "\\b(?:confus\\w*|mix(?:ed|ing)? up|muddled|unclear|fuzzy|a blur|not sure (?:what|whether)|can.t tell (?:what|whether|why)|don.t (?:follow|see why|understand)|unsure (?:what|whether))\\b",
+    "\\b(?:what(?:'s| is) (?:meant|the difference)|(?:difference|distinction) between|same (?:thing|property|meaning) as)\\b",
+    "^(?:i (?:also |still )?wonder(?:ed)?\\s+)?(?:what|why|how (?:does|do|is|are|can)|when (?:does|is)|who (?:counts|qualifies)|where (?:does|is)|which .{0,42}(?:counts|belong)|does|is|are|can a|if .{1,95}, (?:is|does|what|why))\\b.*\\?"
+  ],
+  "application": [
+    "\\b(?:can(?:not|'t)|could(?: not|n't)|struggl(?:e|ed|ing) to|unable to|did(?: not|n't) know (?:how|which|what)(?: to)?|no idea (?:how|which|what)(?: to)?|hard (?:for me )?to|had trouble)\\s+(?:quite |actually |even )?(?:decid|choos|pick|apply|us[ei]|select|classif|place|assign|measur|construct|edit|redact|set|write|work out|put|turn|mak|justif|compar|count|build|design|narrow|figur|calculat|translate)\\w*",
+    "\\b(?:got stuck|stumped|drew a blank|went blank|froze|could only guess|just guessed|at a loss|out of options|couldn.t (?:do|finish) (?:the|my))\\b",
+    "\\b(?:left|leave) .{0,65}\\b(?:blank|empty)|\\b(?:blank (?:page|box)|where i lost it|no idea (?:which|what|how)|couldn.t (?:figure|work)|difficulty applying)\\b"
+  ],
+  "pace": [
+    "\\b(?:too (?:fast|quick(?:ly)?)|slow(?:er)? down|keep up|rushed|rushing|double speed|no (?:time|pause)|ran out of time|more (?:reading )?time|in a flash|barely (?:a minute|paused)|flew (?:by|through)|squeezed into|over before|barely a minute)\\b",
+    "\\b(?:by the time|while|when|before|as)\\b.{0,95}\\b(?:next|changed|advanced|already|moved on|closed|finished|time was called|over|ended|vanished|disappeared|cop(?:y|ied)|read it|reached|vote)\\b",
+    "\\b(?:still|barely)\\b.{0,65}\\b(?:when|as |while|before)\\b.{0,70}\\b(?:chart|slide|instructor|group|rest|discuss|turn|vote|next|answer|start|move|class)\\w*",
+    "\\b(?:went (?:by|past)|(?:slide|diagram|chart|table) was gone|(?:slide|diagram|chart|table) (?:vanished|disappeared)|changed slides|time was called|countdown ended|vote closed|no time to|raced through)\\b"
+  ],
+  "help": [
+    "\\b(?:could|can|would|will) (?:we|you|someone|somebody|the instructor|the class) (?:please |also )?(?:have|see|go|try|use|walk|work|draw|revisit|post|send|share|show|upload|put|explain|get|review|practice|repeat|look|run|cover|give|do)\\b",
+    "\\bplease (?:show|share|explain|post|send|upload|repeat|give|walk|bring|add|go|revisit|include)\\b|\\b(?:i.d (?:appreciate|welcome|like|love)|i would (?:appreciate|welcome|like|love)) (?:to see|to try|a |an |one |another |some |more |the )",
+    "\\b(?:is there|any chance|would it be possible)\\b.{0,65}\\b(?:example|copy|practice|see|post|share|walkthrough|notes|guide|solution|worksheet|look|review)\\b"
+  ],
+  "veto": {
+    "concept": "\\b(?:not (?:at all )?confus|no (?:longer |more )?confus|wasn.t confus|isn.t confus|didn.t mix up|no questions)\\w*",
+    "application": "\\b(?:didn.t|never|did not|no longer) (?:get |got |feel )?(?:stuck|struggle|have trouble)|\\b(?:had|have) no (?:problem|trouble|difficulty)\\b",
+    "help": "\\b(?:no need (?:to|for)|don.t need|do not need|not asking|didn.t ask|never asked)\\b",
+    "pace": "\\b(?:no need to|don.t need to|didn.t need to|did not need to|not too|wasn.t too|was not too|easy to keep up|could keep up|(?:pace|timing|speed) (?:was |worked |suited |felt )?(?:fine|right|comfortable|me|great|good))\\b|\\b(?:app|software|robot|device|engine|car|bus|rig|website|camera)\\b.{0,30}\\b(?:loaded|moved|ran|responded|went|was|is) too (?:fast|quick)|\\b(?:thought|expected) (?:we.d|we would|i.d|i would) (?:need to|have to) slow down\\b",
+    "comprehension": "\\b(?:i (?:like|liked|love|loved|prefer|finished|already|chose seats)|remind(?:s|ed)? me|pretty sure|look(?:s|ed)? (?:nice|cool|good)|favorite|favourite|jok(?:e|ing))\\b"
+  },
+  "knowledge": {
+    "Technology readiness": [
+      "\\b(?:lab|bench|indoor|demo\\w*|simulation|mock.?up|prototype|test rig|test site|controlled)\\b",
+      "\\b(?:field|pilot|site|trial|deploy\\w*|real|operat\\w*|repeat\\w*|shift|actual|setting|winter|outdoor\\w*|noise|dust|weather|work\\w*|environment|traffic|shak\\w*|vibrat\\w*|wear)\\b"
+    ],
+    "Technology adoption": [
+      "\\b(?:trial|install\\w*|sign.?up\\w*|download\\w*|launch|renew\\w*|first|discount\\w*|switch\\w*|cohort|retention|promotion|free|user\\w*|account\\w*)\\b",
+      "\\b(?:return\\w*|keep|kept|continu\\w*|habit\\w*|routin\\w*|churn|again|stay\\w*|repeat\\w*|renew\\w*|later|actually|fit|cost\\w*|last|expir\\w*|training|work\\w*|after|compar\\w*|revisit\\w*)\\b"
+    ],
+    "Responsible use": [
+      "\\b(?:name\\w*|pseudonym\\w*|quot\\w*|consent|permission|notice|detail\\w*|data|role|field\\w*|purpose|identifier\\w*|retention|audience|attribute\\w*|roster|collect\\w*|delet\\w*|disclos\\w*)\\b",
+      "\\b(?:identif\\w*|recogniz\\w*|point\\w*|revea\\w*|audience|person|someone|author|speaker|need\\w*|trace\\w*|restrict\\w*|access|combin\\w*|unique|only|rare|public|viewer\\w*|link|know\\w*|holder|purpose)\\b"
+    ]
+  },
+  "reason": "\\b(?:because|so|since|means?|shows?|leaves?|can still|could (?:hide|expose|mask)|even (?:when|with|without|after)|depends? on|stronger|better evidence|alone|still|only|whereas|unlike|otherwise|rather than|lets? us|help\\w* us|after|does not|doesn.t|can (?:prove|identify|expose|hide|mask|trace)|tell\\w* us|gives?|introduc\\w*)\\b"
+}

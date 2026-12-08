@@ -1,0 +1,91 @@
+id,batch,topic,text,labels
+N001,1-1,Technology readiness,I couldn't keep up with the last clip. Could we have a version with pauses?,help pace
+N002,1-1,Technology readiness,Could you upload a worked example with a failed stress test?,help
+N003,1-1,Technology readiness,We had to vote before I finished reading the operator's log.,pace
+N004,1-1,Technology readiness,I'd appreciate a second set of operating logs to practice with.,help
+N005,1-1,Technology readiness,I wrote three possible tests and couldn't pick the one that would catch a missed alarm.,application
+N006,1-1,Technology readiness,"Is the last stage about the alarm being built, or about it working on a live timetable?",concept
+N007,1-1,Technology readiness,I was confused yesterday. Today the distinction finally clicked.,
+N008,1-1,Technology readiness,The field pilot matters because actual crews sometimes silence alarms during maintenance.,comprehension
+N009,1-1,Technology readiness,A factory result alone gives weak evidence about the station: the gates shake every time a train pulls in.,comprehension
+N010,1-1,Technology readiness,I don't see why an empty station counts as a realistic setting. Please show us how you judged that.,concept help
+N011,1-2,Technology readiness,A quiet bench trial establishes that the alarm can sound. A crowded platform introduces noise that can mask it.,comprehension
+N012,1-2,Technology readiness,I was still calculating the false alarm rate when the slide changed to maintenance costs.,pace
+N013,1-2,Technology readiness,I took the field notes home because the cover had a nice map.,
+N014,1-2,Technology readiness,A short demonstration misses the wear that builds up after a thousand cycles.,comprehension
+N015,1-2,Technology readiness,I'm confused by the two meanings of “ready” on the station checklist.,concept
+N016,1-2,Technology readiness,What is the difference between a trial run and acceptance testing? We moved on before I copied the table.,concept pace
+N017,1-2,Technology readiness,The lecture practically sprinted through the bit about winter trials.,pace
+N018,1-2,Technology readiness,The station-floor example went too fast for me.,pace
+N019,1-2,Technology readiness,Does testing on an empty platform count as a field trial if no trains are running?,concept
+N020,1-2,Technology readiness,The gate trial makes sense when you do it. My own test plan is a blank page.,application
+N021,1-3,Technology readiness,I cannot decide whether to keep the sensor in the workshop for another month.,application
+N022,1-3,Technology readiness,The test rig moved too fast for the camera to capture. The lesson pace was fine.,
+N023,1-3,Technology readiness,The worksheet asks “Could we have another prototype?” in its third line.,
+N024,1-3,Technology readiness,Please share the test protocol we used in the station exercise.,help
+N025,1-3,Technology readiness,A field test exposes vibration because the platform moves under load. I can't decide how much vibration to simulate.,application comprehension
+N026,1-3,Technology readiness,I still mix up a supplier demo and an operational trial.,concept
+N027,1-3,Technology readiness,Any chance we could look at the vendor's field notes next week?,help
+N028,1-3,Technology readiness,I liked hearing the recording from the station.,
+N029,1-3,Technology readiness,"For our station alarm I understood the levels, then had no idea what evidence to ask the supplier for.",application
+N030,1-3,Technology readiness,I got stuck choosing between two test durations. Would you walk the class through that decision?,application help
+N031,2-1,Technology adoption,I was still plotting October when we were discussing December.,pace
+N032,2-1,Technology adoption,Please show the class a retention chart with a seasonal dip.,help
+N033,2-1,Technology adoption,I can define retention. Applying it to people who only eat on campus during exams defeated me.,application
+N034,2-1,Technology adoption,Is scanning your badge once enough to count as adopting the meal service?,concept
+N035,2-1,Technology adoption,We spent half the session on downloads and raced through repeat purchases.,pace
+N036,2-1,Technology adoption,"I couldn't choose the right cohort for exam week, and we moved on before I could finish the chart.",application pace
+N037,2-1,Technology adoption,I'm confused about the link between price and switching costs.,concept
+N038,2-1,Technology adoption,The walkthrough was too quick for me once the lunchtime data appeared.,pace
+N039,2-1,Technology adoption,The chart sequence was too fast. Would you post the annotated version?,help pace
+N040,2-1,Technology adoption,I liked how the little chart grew when you pressed play.,
+N041,2-2,Technology adoption,Our cashier said the app is too fast for his old phone.,
+N042,2-2,Technology adoption,Renewals can hide unused accounts because billing continues even when nobody visits. Could we see the usage logs as well?,comprehension help
+N043,2-2,Technology adoption,I cannot decide what to count when a meal pass is shared. Please share a worked calculation.,application help
+N044,2-2,Technology adoption,Could we have one more example with a prepaid meal plan?,help
+N045,2-2,Technology adoption,The worksheet said “Please show your work.” That was a fair instruction.,
+N046,2-2,Technology adoption,I got stuck choosing an observation window for the meal-pass launch.,application
+N047,2-2,Technology adoption,I'm not confused about the chart anymore.,
+N048,2-2,Technology adoption,I still mix up first purchase and repeat use in the dining-hall example.,concept
+N049,2-2,Technology adoption,A customer can renew automatically and never return to the counter. Purchases after renewal give better evidence of use.,comprehension
+N050,2-2,Technology adoption,Repeat use after full prices return is stronger evidence because the lunch discount no longer drives visits.,comprehension
+N051,2-3,Technology adoption,A trial badge records first exposure. Coming back every Friday gives evidence of a routine.,comprehension
+N052,2-3,Technology adoption,A worked answer to the renewal question would be handy. Could you post it?,help
+N053,2-3,Technology adoption,I couldn't decide which receipts to include for commuters with two accounts.,application
+N054,2-3,Technology adoption,Keeping last month's customers separate from new sign-ups lets us see who actually stayed.,comprehension
+N055,2-3,Technology adoption,My turnover estimate for the lunch club was basically a guess. I didn't know which customers belonged in the denominator.,application
+N056,2-3,Technology adoption,What separates a returning visitor from a retained one? Could you put both definitions on the board?,concept help
+N057,2-3,Technology adoption,The cohort chart went by before I could read its legend.,pace
+N058,2-3,Technology adoption,What does an inactive subscriber mean if the plan renews automatically?,concept
+N059,2-3,Technology adoption,Would you send us the spreadsheet from the lunch-card case?,help
+N060,2-3,Technology adoption,I know all this already.,
+N061,3-1,Responsible use,Keeping only the section total removes a link back to a specific musician that the lesson plan doesn't need.,comprehension
+N062,3-1,Responsible use,My partner wrote “I'm confused” on the sample form as a joke. I followed the discussion.,
+N063,3-1,Responsible use,We had no time to read the second permission slip. Would you share it for practice?,help pace
+N064,3-1,Responsible use,Removing names still leaves a recognizable solo. I can't decide which part of the clip to keep.,application comprehension
+N065,3-1,Responsible use,Are “anonymous” and “encrypted” describing the same property?,concept
+N066,3-1,Responsible use,I was on the first quote while the room was already voting on the third.,pace
+N067,3-1,Responsible use,Removing the name leaves the instrument and chair number. In a quartet that pair gives away the player.,comprehension
+N068,3-1,Responsible use,I barely got a look at the access diagram before the break.,pace
+N069,3-1,Responsible use,"I don't follow the difference between privacy and secrecy, and the diagram was gone before I could read it.",concept pace
+N070,3-1,Responsible use,I'd appreciate a checklist for using a comment in a concert program.,help
+N071,3-2,Responsible use,There is no need to slow down over the examples. I could follow them.,
+N072,3-2,Responsible use,The last privacy slide went too fast to copy.,pace
+N073,3-2,Responsible use,"By the time I finished reading the permission slip, we'd started the next exercise.",pace
+N074,3-2,Responsible use,I got stuck rewriting a quote from our only harp player.,application
+N075,3-2,Responsible use,"I know the principle, but I had no idea which details would point back to the musician.",application
+N076,3-2,Responsible use,Could you share a plain-language permission form for recording a rehearsal?,help
+N077,3-2,Responsible use,The word “quote” appears twice in the heading.,
+N078,3-2,Responsible use,Students agreed to a private critique. Playing the recording for next year's applicants changes the audience.,comprehension
+N079,3-2,Responsible use,A clip can identify the musician because the solo part belongs to one person.,comprehension
+N080,3-2,Responsible use,What does a limited audience mean if a recording can be forwarded?,concept
+N081,3-3,Responsible use,Choosing a deletion date for the rehearsal tapes was where I went blank.,application
+N082,3-3,Responsible use,I got stuck trying to keep the music detail without revealing the soloist. Could we see your rewrite?,application help
+N083,3-3,Responsible use,The practice file downloaded without a problem.,
+N084,3-3,Responsible use,I'm confused about whether permission follows an audio clip when the audience changes.,concept
+N085,3-3,Responsible use,Can we revisit the example about a guest conductor next time?,help
+N086,3-3,Responsible use,When does a distinctive voice become identifying information? Please explain that in the next class.,concept help
+N087,3-3,Responsible use,Please show an excerpt with both the name and the instrument removed.,help
+N088,3-3,Responsible use,I still mix up pseudonyms with permission to publish.,concept
+N089,3-3,Responsible use,I couldn't decide whether to cut the venue or the date from the concert comment.,application
+N090,3-3,Responsible use,I liked that form because the notes were printed in green.,
